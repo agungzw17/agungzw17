@@ -1,220 +1,184 @@
-# Hi there 👋 I'm Agung Wibowo
-
-<div align="center">
-
-### Flutter Developer (4+ YoE) • Mobile & Full-Stack Engineer • Mobile First
-
-Building production-ready applications from mobile to backend while continuously learning software architecture, distributed systems, and DevOps.
-
-<p>
-  <a href="https://agung-wibowo.xyz/" target="_blank">🌐 Portfolio</a> •
-  <a href="https://www.linkedin.com/in/agung-wibowo-8981451a4/" target="_blank">💼 LinkedIn</a> •
-  <a href="https://github.com/agungzw17" target="_blank">🐙 GitHub</a>
+<!-- Banner -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=30&duration=3500&pause=1000&color=3FB950&center=true&vCenter=true&width=900&lines=Hi+there+%F0%9F%91%8B+I'm+Agung+Wibowo;Flutter+Developer+(4%2B+YoE);Mobile+%26+Full-Stack+Engineer;Backend+Engineering+Enthusiast;Always+Learning+New+Technologies" />
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=agungzw17&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+<h3 align="center">
+Flutter Developer (4+ YoE) • Mobile & Full-Stack Engineer • Mobile First
+</h3>
 
-</div>
+<p align="center">
+Building production-ready applications from mobile to backend while learning software architecture, distributed systems, and DevOps.
+</p>
+
+<p align="center">
+
+<a href="https://agung-wibowo.xyz/">
+<img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/agung-wibowo-8981451a4/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/agungzw17">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=agungzw17&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
 
 ---
 
-## 🚀 About Me
+# 👨‍💻 About Me
 
-I'm a **Flutter Developer with 4+ years of professional experience**, passionate about building high-quality mobile applications and evolving into a full-stack software engineer.
+I'm a **Flutter Developer with 4+ years of professional experience** building production-ready mobile applications.
 
-Recently, I've been expanding my expertise by designing and building production-ready backend systems, scalable architectures, and deployment pipelines.
+Recently, I've expanded into **Backend Engineering**, **Software Architecture**, and **DevOps**, building complete systems from database design to deployment.
 
-My goal is to build products end-to-end—from idea to production.
+🎯 **Current Goal**
+
+Become a Software Engineer capable of delivering scalable products end-to-end.
 
 ---
 
-## 💻 Tech Stack
+# 🚀 Featured Project
 
-### Mobile
+## Trasaqu
 
-* Flutter
-* Dart
-* Bloc / Cubit
-* Provider
-* Firebase
-* REST API
-* Push Notifications
-* Offline First
-* SQLite
+A SaaS platform for grocery stores helping owners manage inventory, sales, purchases, employees, and business analytics.
+
+### Features
+
+- Authentication
+- Google OAuth
+- Owner & Cashier Roles
+- Store Management
+- Product Management
+- Inventory
+- Transactions
+- Dashboard & Analytics
+- Offline First
+- Search & Pagination
+
+### Tech
+
+Flutter • NestJS • PostgreSQL • Supabase • Docker • JWT
+
+---
+
+# 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,nestjs,nodejs,ts,postgres,supabase,docker,redis,git,github,githubactions,linux,postman,vscode&perline=8"/>
+
+</p>
+
+---
+
+# 🌱 Currently Learning
 
 ### Backend
 
-* NestJS
-* Node.js
-* Express.js
-* TypeScript
-* JWT Authentication
-* Google OAuth
-* Refresh Token Rotation
-* RBAC (Role-Based Access Control)
-
-### Database
-
-* PostgreSQL
-* Supabase
-* SQL
-
-### DevOps
-
-* Docker
-* Docker Compose
-* Jenkins
-* GitHub Actions
-* Fastlane
-* Firebase App Distribution
-* VPS Deployment
+- Redis
+- Queue
+- Background Jobs
+- Rate Limiting
+- Transactions
+- CQRS
 
 ### Architecture
 
-* Clean Architecture
-* Repository Pattern
-* Dependency Injection
-* Modular Monolith
-* Microservices (Learning)
-* Domain-Driven Design (Learning)
-
-### Performance & Security
-
-* Redis Cache
-* Query Optimization
-* Pagination
-* N+1 Query Optimization
-* SSL Pinning
-* OAuth2
-* JWT Security
-
----
-
-## 🚀 Featured Project
-
-### Trasaqu
-
-A SaaS platform for grocery stores that helps owners manage inventory, sales, purchases, employees, and business analytics.
-
-### Current Features
-
-* Authentication
-* Google Login
-* Owner & Cashier Roles
-* Store Management
-* Product Management
-* Inventory
-* Sales & Purchases
-* Dashboard & Analytics
-* Offline First
-* Search & Pagination
-
-### Tech Stack
-
-**Frontend**
-
-* Flutter
-
-**Backend**
-
-* NestJS
-* PostgreSQL
-* Supabase
-* Docker
-* JWT Authentication
-
-**Deployment**
-
-* Docker
-* Jenkins
-* Fastlane
-* Firebase App Distribution
-
----
-
-## 📚 Currently Learning
-
-### Backend Engineering
-
-* Redis
-* Queue
-* Background Jobs
-* Cron Jobs
-* Rate Limiting
-* Transactions
-
-### Software Architecture
-
-* CQRS
-* Event-Driven Architecture
-* Message Queue
-* API Gateway
-* Distributed Systems
+- Modular Monolith
+- Microservices
+- Event Driven Architecture
+- Distributed Systems
 
 ### Infrastructure
 
-* Load Balancer
-* Nginx
-* Docker Networking
-* Horizontal Scaling
-* Monitoring
-
-### Database
-
-* Index Optimization
-* Explain Analyze
-* Locking
-* Isolation Levels
-* Database Migration
+- Docker Networking
+- Load Balancer
+- Horizontal Scaling
+- Monitoring
+- Nginx
 
 ---
 
-## 🎯 Recent Achievements
+# 🏆 Recent Achievements
 
-* ✅ Built a complete JWT Authentication System
-* ✅ Implemented Google OAuth Login
-* ✅ Implemented Refresh Token Rotation
-* ✅ Designed Social Account Architecture
-* ✅ Built Role-Based Access Control
-* ✅ Designed Production Database Schema
-* ✅ Dockerized Backend Services
-* ✅ Built CI/CD Pipeline
-* ✅ Developed Production-ready Flutter Architecture
-* ✅ Implemented Product, Inventory, and Transaction APIs
-* ✅ Implemented Pagination & Search
-* ✅ Strengthened Backend Security
-
----
-
-## 🌱 Current Focus
-
-* Building production-ready backend services
-* Learning scalable system design
-* Improving DevOps and cloud deployment
-* Exploring distributed systems
-* Becoming a well-rounded Software Engineer
+- ✅ Production-ready JWT Authentication
+- ✅ Google OAuth Login
+- ✅ Refresh Token Rotation
+- ✅ Role-Based Access Control
+- ✅ Production Database Design
+- ✅ Dockerized Backend
+- ✅ CI/CD Pipeline
+- ✅ Flutter Production Architecture
+- ✅ Product & Inventory APIs
+- ✅ Transaction APIs
+- ✅ Pagination & Search
+- ✅ Backend Security
 
 ---
 
-## 📈 GitHub Stats
+# 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=agungzw17&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agungzw17&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=agungzw17&show_icons=true&theme=github_dark_dimmed&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github"/>
+
+<img width="49%" src="https://streak-stats.demolab.com?user=agungzw17&theme=github-dark-blue&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=agungzw17&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agungzw17&layout=compact&theme=github_dark_dimmed&hide_border=true&langs_count=8"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=agungzw17&theme=github_dark"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=agungzw17&theme=tokyo-night" />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=agungzw17&theme=github-dark&hide_border=true&radius=16"/>
 </p>
 
 ---
 
-## 📫 Connect With Me
+# 🏅 GitHub Trophy
 
-* 🌐 Portfolio: https://agung-wibowo.xyz/
-* 💼 LinkedIn: https://www.linkedin.com/in/agung-wibowo-8981451a4/
-* 🐙 GitHub: https://github.com/agungzw17
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=agungzw17&theme=algolia&no-frame=true&row=2&column=4"/>
+
+</p>
+
+---
+
+# 📈 Contribution Snake
+
+> Enable GitHub Action to generate this automatically.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/agungzw17/agungzw17/output/github-contribution-grid-snake-dark.svg"/>
+</p>
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+
+<a href="https://agung-wibowo.xyz/">🌐 Portfolio</a> •
+<a href="https://www.linkedin.com/in/agung-wibowo-8981451a4/">LinkedIn</a> •
+<a href="https://github.com/agungzw17">GitHub</a>
+
+</p>
+
+---
+
+<p align="center">
+
+> **"Never stop learning. Every project is another step toward becoming a better engineer."**
+
+</p>
