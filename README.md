@@ -218,7 +218,3 @@ A SaaS platform for grocery stores that helps owners manage inventory, sales, pu
 * 🌐 Portfolio: https://agung-wibowo.xyz/
 * 💼 LinkedIn: https://www.linkedin.com/in/agung-wibowo-8981451a4/
 * 🐙 GitHub: https://github.com/agungzw17
-
----
-
-> *"Never stop learning. Every project is another step toward becoming a better engineer."*
