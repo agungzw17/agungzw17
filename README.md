@@ -74,7 +74,7 @@ Flutter • NestJS • PostgreSQL • Supabase • Docker • JWT
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=androidstudio,flutter,dart,java,kotlin,firebase,nestjs,nodejs,ts,postgres,supabase,docker,redis,git,github,githubactions,linux,postman,vscode&perline=8"/>
+<img src="https://skillicons.dev/icons?i=androidstudio,flutter,dart,kotlin,firebase,nestjs,nodejs,ts,postgres,supabase,docker,redis,git,github,githubactions,linux,postman,vscode&perline=8"/>
 
 </p>
 
